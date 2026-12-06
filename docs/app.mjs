@@ -14,7 +14,10 @@ function section(title, ...kids) { return el('section', 'block', el('h3', null, 
 function list(items, render, empty = 'None.') {
   if (!items.length) return el('p', 'muted', empty);
   const ul = el('ul');
-  for (const i of items) ul.append(el('li', null, render(i)));
+  for (const i of items) {
+    const content = render(i);
+    ul.append(el('li', null, ...(Array.isArray(content) ? content : [content])));
+  }
   return ul;
 }
 function badge(text, cls) { return el('span', `badge ${cls}`, text); }
