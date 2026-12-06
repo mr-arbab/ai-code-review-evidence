@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>AI Code Review Evidence — PhynixClub</title>
+<meta name="description" content="Don't trust AI-generated code. Verify it. A local, deterministic inspector for AI coding claims.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <p class="brand">PhynixClub</p>
+    <h1>AI Code Review Evidence</h1>
+    <p class="tag">Don't trust AI-generated code. Verify it.</p>
+  </div>
+  <a class="site" href="https://joinphynixclub.com" rel="noopener noreferrer">joinphynixclub.com</a>
+</header>
+<main>
+  <p class="notice">Everything runs locally in this page. Nothing is uploaded, stored or tracked. This page cannot inspect a repository: paste Git metadata produced by the CLI (<code>capture</code>) or written by hand. Imported evidence is untrusted and no command in it is ever run.</p>
+  <section class="panel" aria-labelledby="in-h">
+    <h2 id="in-h">Evidence JSON</h2>
+    <textarea id="input" spellcheck="false" rows="14" aria-label="Evidence JSON" placeholder="Paste evidence JSON, or load the synthetic demo."></textarea>
+    <div class="row">
+      <button id="demo" type="button">Load synthetic demo</button>
+      <button id="inspect" type="button" class="primary">Inspect</button>
+      <button id="clear" type="button">Clear</button>
+    </div>
+    <div id="error" role="alert" hidden></div>
+  </section>
+  <section id="results" class="panel" aria-live="polite" hidden>
+    <div class="row between">
+      <h2>Report</h2>
+      <div class="row">
+        <button id="copy-md" type="button">Copy Markdown</button>
+        <button id="copy-json" type="button">Copy JSON</button>
+        <button id="dl-md" type="button">Export .md</button>
+        <button id="dl-json" type="button">Export .json</button>
+      </div>
+    </div>
+    <div id="report"></div>
+  </section>
+</main>
+<footer>Secret and path redaction is best-effort. Completeness is not a probability of correctness, security or production safety. Version 0.1.0 · MIT</footer>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

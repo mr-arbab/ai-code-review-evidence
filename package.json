@@ -1,0 +1,13 @@
+{
+  "name": "ai-code-review-evidence",
+  "version": "0.1.0",
+  "description": "Don't trust AI-generated code. Verify it. A deterministic, zero-dependency evidence inspector for AI coding claims.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://joinphynixclub.com",
+  "author": "PhynixClub",
+  "bin": { "review-evidence": "bin/review-evidence.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "inspect:example": "node bin/review-evidence.mjs inspect examples/evidence.json" },
+  "files": ["bin", "docs/core.mjs", "examples", "skills", "README.md", "LICENSE"]
+}

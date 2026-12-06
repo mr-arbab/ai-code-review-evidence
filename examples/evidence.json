@@ -1,0 +1,107 @@
+{
+  "schema": "ai-code-review-evidence/v1",
+  "objective": "Add a password-reset flow to a demo web app (synthetic example)",
+  "commit": "9f3c2a1e5b",
+  "git": {
+    "source": "machine-observed",
+    "head": "9f3c2a1e5b",
+    "branch": "feature/password-reset",
+    "base": "1a2b3c4d5e",
+    "clean": false,
+    "changedFiles": [
+      "src/auth/reset.js",
+      "src/auth/session.js",
+      "db/migrations/0007_reset_tokens.sql",
+      "package.json",
+      "config/mail.yml",
+      "tests/reset.test.js",
+      "README.md"
+    ],
+    "uncommittedFiles": [
+      "src/auth/session.js"
+    ]
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "type": "tests",
+      "text": "All tests pass."
+    },
+    {
+      "id": "c2",
+      "type": "build",
+      "text": "The production build succeeds."
+    },
+    {
+      "id": "c3",
+      "type": "browser",
+      "text": "Password reset was verified in the browser."
+    },
+    {
+      "id": "c4",
+      "type": "coverage",
+      "text": "Coverage is above 80%."
+    },
+    {
+      "id": "c5",
+      "type": "completion",
+      "text": "The feature is complete and ready to release."
+    }
+  ],
+  "tests": [
+    {
+      "id": "t1",
+      "source": "user-reported",
+      "commit": "9f3c2a1e5b",
+      "exitCode": 0,
+      "total": 42,
+      "passed": 42,
+      "failed": 0,
+      "skipped": 0
+    }
+  ],
+  "build": [
+    {
+      "id": "b1",
+      "source": "machine-observed",
+      "commit": "9f3c2a1e5b",
+      "exitCode": 0
+    }
+  ],
+  "browser": [
+    {
+      "id": "w1",
+      "source": "user-reported",
+      "commit": "5d4e3f2a1b",
+      "verified": true
+    }
+  ],
+  "coverage": [],
+  "blockers": [],
+  "requirements": [
+    {
+      "id": "r1",
+      "type": "tests",
+      "text": "Test suite passes on the release commit",
+      "mandatory": true
+    },
+    {
+      "id": "r2",
+      "type": "build",
+      "text": "Build succeeds on the release commit",
+      "mandatory": true
+    },
+    {
+      "id": "r3",
+      "type": "browser",
+      "text": "Browser verification on the release commit",
+      "mandatory": true
+    },
+    {
+      "id": "r4",
+      "type": "coverage",
+      "text": "Coverage measured on the release commit",
+      "mandatory": false
+    }
+  ]
+}
