@@ -1,35 +1,11 @@
 # Distribution checklist
 
-Status: nothing below has been done. Do not mark an item complete until it is verified. Add real URLs only after they exist.
+SOURCE 010 is live.
 
-## GitHub
-- [ ] Create the public repository and push `main`.
-- [ ] Description: "Don't trust AI-generated code. Verify it." Homepage: https://joinphynixclub.com
-- [ ] Topics: `ai-code-review`, `code-review`, `evidence`, `llm`, `agent-skill`, `zero-dependency`.
-- [ ] Confirm LICENSE (MIT) is detected and README renders.
-- [ ] Tag `v0.1.0` and create a release with a short changelog.
-
-## GitHub Pages
-- [ ] Settings → Pages → deploy from branch `main`, folder `/docs`.
-- [ ] Open the published page in a real browser: load demo, inspect, copy and export Markdown/JSON, check the console for CSP errors.
-- [ ] Record the verified Pages URL here: `<pending>`.
-
-## skills.sh
-- [ ] Confirm `skills/ai-code-review-evidence/SKILL.md` has valid frontmatter (`name`, `description`) and is 300 words or fewer.
-- [ ] Follow the current skills.sh submission instructions and record the listing URL: `<pending>`.
-
-## Explore
-- [ ] Add the project through the PhynixClub Explore process; use the tagline, repository link and Pages link.
-- [ ] Record the Explore URL: `<pending>`.
-
-## Sitemap
-- [ ] Add the project page to the PhynixClub sitemap after its URL exists.
-- [ ] Re-fetch the sitemap and confirm the entry.
-
-## RSS
-- [ ] Add an entry for `publication.md` (title, date, canonical link) to the PhynixClub feed once the article URL exists.
-- [ ] Validate the feed.
-
-## Final
-- [ ] Re-run `npm test` and the CLI smoke check on the release commit.
-- [ ] Re-inspect the project's own evidence against the release commit before announcing.
+- [x] Public MIT repository, release topics and `v0.1.0` release. [Repository](https://github.com/mr-arbab/ai-code-review-evidence) · [Release](https://github.com/mr-arbab/ai-code-review-evidence/releases/tag/v0.1.0)
+- [x] GitHub Pages serves `main` from `/docs`. Chrome loaded the demo and displayed the expected claim classifications and 50% evidence completeness. [Online inspector](https://mr-arbab.github.io/ai-code-review-evidence/)
+- [x] Agent Skill published in the repository with valid frontmatter and fewer than 300 words. [Agent Skill](https://github.com/mr-arbab/ai-code-review-evidence/blob/main/skills/ai-code-review-evidence/SKILL.md)
+- [ ] skills.sh discovery. The listing returned unavailable on the single discovery check.
+- [x] Published one Explore Resource after the duplicate search. The exact permalink returned HTTP 200 without credentials and contained the three product links. [PhynixClub Resource](https://joinphynixclub.com/explore/p/67bd1c43-353b-4f48-9550-2efd95e678a4)
+- [x] Verified the permalink in both public XML feeds. [Sitemap](https://joinphynixclub.com/sitemap.xml) · [RSS](https://joinphynixclub.com/rss.xml)
+- [x] Release code at `02a7e48` passed 23 offline tests and the CLI smoke check. The private handoff and self-review are excluded from Git history.

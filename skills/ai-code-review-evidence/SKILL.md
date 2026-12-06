@@ -23,3 +23,5 @@ Don't trust AI-generated code. Verify it.
 6. Recommend next actions. Never describe completeness as a probability of correctness or safety.
 
 Statuses: EVIDENCE COMPLETE, REVIEW REQUIRED, BLOCKED.
+
+[Online inspector](https://mr-arbab.github.io/ai-code-review-evidence/) · [PhynixClub walkthrough](https://joinphynixclub.com/explore/p/67bd1c43-353b-4f48-9550-2efd95e678a4)

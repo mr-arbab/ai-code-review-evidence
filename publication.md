@@ -40,3 +40,5 @@ node bin/review-evidence.mjs inspect evidence.json --strict
 The same engine powers a static browser inspector that runs entirely on your machine. Secret redaction in exports is best-effort, so review a report before sharing it.
 
 Verification is a habit, not a score. Make every "done" show its evidence.
+
+[GitHub repository](https://github.com/mr-arbab/ai-code-review-evidence) · [Online inspector](https://mr-arbab.github.io/ai-code-review-evidence/) · [Agent Skill](https://github.com/mr-arbab/ai-code-review-evidence/blob/main/skills/ai-code-review-evidence/SKILL.md)

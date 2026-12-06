@@ -4,6 +4,8 @@
 
 A zero-dependency, deterministic toolkit from [PhynixClub](https://joinphynixclub.com) that checks whether AI-generated coding and release claims are supported by the evidence you actually supply. One shared engine (`docs/core.mjs`) powers both the CLI and a static browser inspector. No AI APIs, backend, database or network calls. Version 0.1.0, MIT, Node.js 20+.
 
+[Online inspector](https://mr-arbab.github.io/ai-code-review-evidence/) · [Agent Skill](https://github.com/mr-arbab/ai-code-review-evidence/blob/main/skills/ai-code-review-evidence/SKILL.md) · [PhynixClub Resource](https://joinphynixclub.com/explore/p/67bd1c43-353b-4f48-9550-2efd95e678a4)
+
 ## Quick start
 
 ```sh
@@ -93,7 +95,6 @@ Rounded to one decimal. With no applicable requirements the value is `n/a` and t
 - Path-based indicators (authentication, authorization, payments, migrations, dependencies, configuration, security) are review prompts, not confirmed vulnerabilities, and keyword matching has false positives and negatives.
 - Passing tests do not prove correctness. Coverage is never inferred from test counts.
 - The tool cannot detect forged evidence. It reports consistency between claims and what was supplied.
-- Real-browser verification of `docs/` is pending.
 
 ## Layout
 
